@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 🎮 Responsive container */
+.app {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 9/16;   /* keeps image ratio */
+  margin: auto;
+  background-image: url("/bg.jpeg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+/* 🕳️ Grid */
+.grid {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* 🕳️ Hole */
+.hole {
+  position: absolute;
+  width: 15%;
+  height: 15%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+/* 🐰 Mole */
+.mole {
+  font-size: 2.5rem;
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: pop 0.2s ease;
+}
+
+/* ✨ Animation */
+@keyframes pop {
+  from {
+    transform: translateX(-50%) scale(0);
+  }
+  to {
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+/* 💀 Game Over */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+}
+
+/* 🎮 GAME CONTAINER */
+.app {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 9/16;
+  margin: auto;
+  background-image: url("/bg.jpeg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* 🎯 TITLE */
+.title {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px white;
+}
+
+/* 🏆 SCORE BOARD */
+.score-board {
+  position: absolute;
+  top: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 15px;
+  z-index: 3;
+}
+
+.score-board span {
+  background: rgba(0,0,0,0.5);
+  padding: 5px 12px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* 🕳️ GRID */
+.grid {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* 🕳️ HOLE */
+.hole {
+  position: absolute;
+  width: 15%;
+  height: 15%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+/* 🐰 MOLE */
+.mole {
+  font-size: 2.5rem;
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: pop 0.2s ease;
+}
+
+/* ✨ ANIMATION */
+@keyframes pop {
+  from {
+    transform: translateX(-50%) scale(0);
+  }
+  to {
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+/* 💀 GAME OVER */
+.game-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.85);
+  padding: 20px;
+  border-radius: 15px;
+  z-index: 10;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.rules {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  z-index: 20;
+  width: 80%;
+}
+
+.rules h2 {
+  margin-bottom: 10px;
+  color: #00ffcc;
+}
+
+.rules ul {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.rules li {
+  margin: 6px 0;
+}
+
+.rules button {
+  padding: 10px 20px;
+  border: none;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+}
